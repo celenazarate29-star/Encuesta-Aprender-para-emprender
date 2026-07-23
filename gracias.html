@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¡Gracias! · Aprender para Emprender</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap');
+  :root{
+    --bg: #F3EFE3; --card: #FFFDF8; --ink: #24211B; --ink-soft: #6B6759;
+    --forest: #234C3F; --forest-dark: #16332A; --line: #E4DCC6; --radius: 18px;
+  }
+  *{ box-sizing: border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background: var(--bg);
+    background-image: radial-gradient(circle at 12% 8%, rgba(217,164,65,0.14), transparent 40%),
+                       radial-gradient(circle at 88% 92%, rgba(35,76,63,0.10), transparent 45%);
+    color: var(--ink); font-family:'Work Sans', sans-serif;
+    min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px;
+  }
+  .card{
+    background: var(--card); border:1px solid var(--line); border-radius: var(--radius);
+    padding: 40px 30px; max-width: 460px; text-align:center;
+    box-shadow: 0 1px 2px rgba(36,33,27,0.04), 0 12px 30px -18px rgba(36,33,27,0.25);
+  }
+  svg path{ stroke:var(--forest); stroke-width:5; fill:none; stroke-linecap:round; }
+  h1{ font-family:'Fraunces', serif; font-size:24px; color:var(--forest-dark); margin: 18px 0 10px; }
+  p{ color: var(--ink-soft); font-size:14.5px; line-height:1.6; margin:0 0 22px; }
+  a.btn{
+    display:inline-block; background: var(--forest); color:#fff; text-decoration:none;
+    border-radius:12px; padding:12px 22px; font-weight:700; font-size:14.5px;
+  }
+  a.btn:hover{ background: var(--forest-dark); }
+</style>
+</head>
+<body>
+  <div class="card">
+    <svg width="60" height="60" viewBox="0 0 60 60">
+      <path d="M30 55 L30 26" />
+      <path d="M30 34 C 14 34, 10 20, 14 10 C 26 12, 32 22, 30 34 Z" />
+      <path d="M30 26 C 46 26, 50 14, 47 6 C 35 8, 28 16, 30 26 Z" />
+    </svg>
+    <h1>¡Gracias por su respuesta!</h1>
+    <p>Su opinión nos ayuda a seguir fortaleciendo el programa Aprender para Emprender.</p>
+    <a class="btn" href="/">Responder otra encuesta</a>
+  </div>
+</body>
+</html>
